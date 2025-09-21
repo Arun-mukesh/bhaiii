@@ -1,0 +1,11 @@
+pyinstaller --onefile --windowed ^
+  --add-data "face.ico;." ^
+  --add-data "attendance_report;attendance_report" ^
+  --add-data "data;data" ^
+  --add-data "database;database" ^
+  --add-data "old pages;old pages" ^
+  --add-data "pic/*;pic" ^
+  --add-data "classifier.xml;." ^
+  --add-data "haarcascade_frontalface_default.xml;." ^
+  login.py
+
